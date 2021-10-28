@@ -15,7 +15,9 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-razor-movies-kayleysyrett.git
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![SS 2](https://user-images.githubusercontent.com/73078305/139248794-898d06fc-5942-43f5-9f3e-21c388025b62.JPG)
+![SS 3](https://user-images.githubusercontent.com/73078305/139248796-befd5963-c9a7-4a5b-a65f-0c1d63c3aac2.JPG)
+![SS](https://user-images.githubusercontent.com/73078305/139248798-ef209c9a-3cc6-423a-86ab-7588d5a36ff0.JPG)
 
 
 
